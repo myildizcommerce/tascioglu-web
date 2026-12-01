@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /eski.html
+
+Sitemap: https://www.tascioglutemizlik.com/sitemap.xml
