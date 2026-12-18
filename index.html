@@ -72,6 +72,11 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 #stats{grid-template-columns:repeat(5,1fr)}
 @media (max-width: 1000px){#stats{grid-template-columns:repeat(3,1fr)}}
 @media (max-width: 600px){#stats{grid-template-columns:repeat(2,1fr)}#stats>div:last-child{grid-column:1/-1}}
+.ev-minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:100%;max-width:820px}
+.ev-mini{display:flex;flex-direction:column;gap:4px;padding:20px;border-radius:18px;background:#FFFFFF;border:1px solid #E1EBFA;text-decoration:none;color:#0F1E3A !important;transition:box-shadow .2s,transform .2s}
+.ev-mini:hover{box-shadow:0 14px 34px rgba(15,30,58,.10);transform:translateY(-2px)}
+.ev-mini b{font-size:17px}.ev-mini span{font-size:14px;color:#6B7A93}
+@media (max-width:600px){.ev-minis{grid-template-columns:1fr;gap:10px}.ev-mini{flex-direction:row;justify-content:space-between;align-items:center;padding:16px 18px}}
 </style>
 <style>[hidden]{display:none !important}
 .hero-wide{display:block}.hero-169{display:none}
@@ -97,7 +102,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 <a class="nav-link" href="#hizmetler" style="color: #0F1E3A; text-decoration: none;">Hizmetlerimiz</a>
 <a class="nav-link" href="#hakkimizda" style="color: #0F1E3A; text-decoration: none;">Hakkımızda</a>
 <a class="nav-link" href="#neden-biz" style="color: #0F1E3A; text-decoration: none;">Neden Biz</a>
-<a class="nav-link" href="#evraklar" style="color: #0F1E3A; text-decoration: none;">Evraklar</a>
+<a class="nav-link" href="evraklar.html" style="color: #0F1E3A; text-decoration: none;">Evraklar</a>
 <a class="nav-link" href="#sss" style="color: #0F1E3A; text-decoration: none;">SSS</a>
 <a class="nav-link" href="#iletisim" style="color: #0F1E3A; text-decoration: none;">İletişim</a>
 </nav>
@@ -116,7 +121,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 <a class="nav-link" href="#hizmetler" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Hizmetlerimiz</a>
 <a class="nav-link" href="#hakkimizda" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Hakkımızda</a>
 <a class="nav-link" href="#neden-biz" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Neden Biz</a>
-<a class="nav-link" href="#evraklar" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Evraklar &amp; Sözleşmeler</a>
+<a class="nav-link" href="evraklar.html" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Evraklar &amp; Sözleşmeler</a>
 <a class="nav-link" href="#sss" data-close-menu style="padding: 12px 4px; color: #0F1E3A; text-decoration: none; font-weight: 600;">Sıkça Sorulan Sorular</a>
 <a class="btn-primary" href="#randevu" data-close-menu style="margin-top: 8px; padding: 14px; border-radius: 12px; background: #1D5FD1; color: #FFFFFF; text-decoration: none; font-weight: 700; text-align: center;">Randevu Al</a>
 <a class="btn-outline" href="tel:+905322846783" style="padding: 14px; border-radius: 12px; border: 1.5px solid #1D5FD1; color: #1D5FD1; text-decoration: none; font-weight: 700; text-align: center;">Hemen Ara: 0532 284 67 83</a>
@@ -337,99 +342,12 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 
 <!-- 8b. EVRAKLAR & SÖZLEŞMELER -->
 <section id="evraklar" style="padding: 96px 20px; background-color: #F7F7F7;">
-<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px;">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center;">
 <span style="font-size: 26px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #1D5FD1;">Evraklar</span>
 <h2 style="margin: 0; max-width: 820px; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;">Evraklar &amp; Sözleşmeler</h2>
-<p style="margin: 0; max-width: 640px; font-size: 16px; color: #4A5873;">Sözleşmelerimizi Word olarak indirip doldurabilir; form ve bilgilendirme evraklarımızı görüntüleyip yazdırabilirsiniz. Güncel fiyatlar için bizi arayın.</p>
-</div>
-<div class="doc-grid">
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/tascioglu-yabanci-personel-is-sozlesmesi.pdf" target="_blank" rel="noopener" aria-label="Yabancı Personel İş Sözleşmesi PDF önizlemesini aç"><img src="assets/evraklar/tascioglu-yabanci-personel-is-sozlesmesi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Sözleşme · Word</span><h3>Yabancı Personel İş Sözleşmesi</h3><div class="doc-meta">Word · 3 sayfa · 13 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/tascioglu-yabanci-personel-is-sozlesmesi.docx" download>Word İndir</a><a class="doc-btn doc-btn-s" href="assets/evraklar/tascioglu-yabanci-personel-is-sozlesmesi.pdf" target="_blank" rel="noopener">Görüntüle</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/tascioglu-kismi-sureli-is-sozlesmesi.pdf" target="_blank" rel="noopener" aria-label="Kısmi Süreli İş Sözleşmesi PDF önizlemesini aç"><img src="assets/evraklar/tascioglu-kismi-sureli-is-sozlesmesi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Sözleşme · Word</span><h3>Kısmi Süreli İş Sözleşmesi</h3><div class="doc-meta">Word · 2 sayfa · 12 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/tascioglu-kismi-sureli-is-sozlesmesi.docx" download>Word İndir</a><a class="doc-btn doc-btn-s" href="assets/evraklar/tascioglu-kismi-sureli-is-sozlesmesi.pdf" target="_blank" rel="noopener">Görüntüle</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/tascioglu-musteri-isveren-danismanlik-sozlesmesi.pdf" target="_blank" rel="noopener" aria-label="Danışmanlık Sözleşmesi – İş Arayan Personel PDF önizlemesini aç"><img src="assets/evraklar/tascioglu-musteri-isveren-danismanlik-sozlesmesi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Sözleşme · Word</span><h3>Danışmanlık Sözleşmesi – İş Arayan Personel</h3><div class="doc-meta">Word · 4 sayfa · 16 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/tascioglu-musteri-isveren-danismanlik-sozlesmesi.docx" download>Word İndir</a><a class="doc-btn doc-btn-s" href="assets/evraklar/tascioglu-musteri-isveren-danismanlik-sozlesmesi.pdf" target="_blank" rel="noopener">Görüntüle</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/tascioglu-temizlik-hizmet-sozlesmesi.pdf" target="_blank" rel="noopener" aria-label="Temizlik Hizmet Sözleşmesi – Firmalar PDF önizlemesini aç"><img src="assets/evraklar/tascioglu-temizlik-hizmet-sozlesmesi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Sözleşme · Word</span><h3>Temizlik Hizmet Sözleşmesi – Firmalar</h3><div class="doc-meta">Word · 3 sayfa · 9 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/tascioglu-temizlik-hizmet-sozlesmesi.docx" download>Word İndir</a><a class="doc-btn doc-btn-s" href="assets/evraklar/tascioglu-temizlik-hizmet-sozlesmesi.pdf" target="_blank" rel="noopener">Görüntüle</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/08-musteri-isveren-danismanlik-sozlesmesi.pdf" target="_blank" rel="noopener" aria-label="Müşteri – İşveren Danışmanlık Sözleşmesi PDF dosyasını aç"><img src="assets/evraklar/08-musteri-isveren-danismanlik-sozlesmesi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Sözleşme</span><h3>Müşteri – İşveren Danışmanlık Sözleşmesi</h3><div class="doc-meta">PDF · 2 sayfa · 42 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/08-musteri-isveren-danismanlik-sozlesmesi.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/08-musteri-isveren-danismanlik-sozlesmesi.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/09-musteri-bilgilendirme-formu.pdf" target="_blank" rel="noopener" aria-label="Müşteri Bilgilendirme Formu PDF dosyasını aç"><img src="assets/evraklar/09-musteri-bilgilendirme-formu.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Form</span><h3>Müşteri Bilgilendirme Formu</h3><div class="doc-meta">PDF · 2 sayfa · 55 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/09-musteri-bilgilendirme-formu.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/09-musteri-bilgilendirme-formu.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/10-is-talep-formu.pdf" target="_blank" rel="noopener" aria-label="İş Talep Formu PDF dosyasını aç"><img src="assets/evraklar/10-is-talep-formu.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Form</span><h3>İş Talep Formu</h3><div class="doc-meta">PDF · 2 sayfa · 49 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/10-is-talep-formu.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/10-is-talep-formu.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/04-ev-temizligi-hizmet-sartlari.pdf" target="_blank" rel="noopener" aria-label="Ev Temizliği Hizmet Şartları PDF dosyasını aç"><img src="assets/evraklar/04-ev-temizligi-hizmet-sartlari.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Şartlar</span><h3>Ev Temizliği Hizmet Şartları</h3><div class="doc-meta">PDF · 1 sayfa · 37 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/04-ev-temizligi-hizmet-sartlari.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/04-ev-temizligi-hizmet-sartlari.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/05-bakim-personeli-hizmet-sartlari.pdf" target="_blank" rel="noopener" aria-label="Bakım Personeli Hizmet Şartları PDF dosyasını aç"><img src="assets/evraklar/05-bakim-personeli-hizmet-sartlari.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Şartlar</span><h3>Bakım Personeli Hizmet Şartları</h3><div class="doc-meta">PDF · 1 sayfa · 32 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/05-bakim-personeli-hizmet-sartlari.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/05-bakim-personeli-hizmet-sartlari.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/03-oturum-izni-gerekli-belgeler.pdf" target="_blank" rel="noopener" aria-label="Oturum İzni İçin Gerekli Belgeler PDF dosyasını aç"><img src="assets/evraklar/03-oturum-izni-gerekli-belgeler.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Oturum İzni</span><h3>Oturum İzni İçin Gerekli Belgeler</h3><div class="doc-meta">PDF · 1 sayfa · 35 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/03-oturum-izni-gerekli-belgeler.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/03-oturum-izni-gerekli-belgeler.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/02-oturum-izni-harc-bilgisi.pdf" target="_blank" rel="noopener" aria-label="Oturum İzni Harç ve Hizmet Bilgisi PDF dosyasını aç"><img src="assets/evraklar/02-oturum-izni-harc-bilgisi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Oturum İzni</span><h3>Oturum İzni Harç ve Hizmet Bilgisi</h3><div class="doc-meta">PDF · 1 sayfa · 35 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/02-oturum-izni-harc-bilgisi.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/02-oturum-izni-harc-bilgisi.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/11-yasli-bakimi.pdf" target="_blank" rel="noopener" aria-label="Yaşlı Bakımı PDF dosyasını aç"><img src="assets/evraklar/11-yasli-bakimi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Bakım</span><h3>Yaşlı Bakımı</h3><div class="doc-meta">PDF · 1 sayfa · 29 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/11-yasli-bakimi.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/11-yasli-bakimi.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/13-hasta-bakimi.pdf" target="_blank" rel="noopener" aria-label="Hasta Bakımı PDF dosyasını aç"><img src="assets/evraklar/13-hasta-bakimi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Bakım</span><h3>Hasta Bakımı</h3><div class="doc-meta">PDF · 1 sayfa · 28 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/13-hasta-bakimi.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/13-hasta-bakimi.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/12-cocuk-bakimi.pdf" target="_blank" rel="noopener" aria-label="Çocuk Bakımı PDF dosyasını aç"><img src="assets/evraklar/12-cocuk-bakimi.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Bakım</span><h3>Çocuk Bakımı</h3><div class="doc-meta">PDF · 1 sayfa · 31 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/12-cocuk-bakimi.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/12-cocuk-bakimi.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/07-temizlik-malzemeleri.pdf" target="_blank" rel="noopener" aria-label="Kullanılan Temizlik Malzemeleri PDF dosyasını aç"><img src="assets/evraklar/07-temizlik-malzemeleri.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Temizlik</span><h3>Kullanılan Temizlik Malzemeleri</h3><div class="doc-meta">PDF · 1 sayfa · 37 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/07-temizlik-malzemeleri.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/07-temizlik-malzemeleri.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/06-referanslar.pdf" target="_blank" rel="noopener" aria-label="Referanslarımız PDF dosyasını aç"><img src="assets/evraklar/06-referanslar.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Kurumsal</span><h3>Referanslarımız</h3><div class="doc-meta">PDF · 1 sayfa · 39 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/06-referanslar.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/06-referanslar.pdf" download>İndir</a></div></div>
-</article>
-<article class="doc-card">
-<a class="doc-thumb" href="assets/evraklar/01-hakkimizda.pdf" target="_blank" rel="noopener" aria-label="Önsöz – Hakkımızda PDF dosyasını aç"><img src="assets/evraklar/01-hakkimizda.webp" alt="" width="360" height="509" loading="lazy" decoding="async"></a>
-<div class="doc-body"><span class="doc-tag">Kurumsal</span><h3>Önsöz – Hakkımızda</h3><div class="doc-meta">PDF · 1 sayfa · 30 KB</div>
-<div class="doc-btns"><a class="doc-btn doc-btn-p" href="assets/evraklar/01-hakkimizda.pdf" target="_blank" rel="noopener">Görüntüle</a><a class="doc-btn doc-btn-s" href="assets/evraklar/01-hakkimizda.pdf" download>İndir</a></div></div>
-</article>
-</div>
+<p style="margin: 0; max-width: 640px; font-size: 16px; color: #4A5873;">Sözleşmelerimizi Word olarak indirip doldurabilir; form ve bilgilendirme evraklarımızı görüntüleyip yazdırabilirsiniz.</p>
+<div class="ev-minis"><a class="ev-mini" href="evraklar.html#sozlesmeler"><b>Sözleşmeler</b><span>5 evrak</span></a><a class="ev-mini" href="evraklar.html#formlar"><b>Formlar</b><span>2 evrak</span></a><a class="ev-mini" href="evraklar.html#bilgi"><b>Bilgi ve Şartlar</b><span>10 evrak</span></a></div>
+<a class="btn-primary" href="evraklar.html" style="display:inline-block; padding: 15px 28px; border-radius: 14px; background:#0F1E3A; color:#FFFFFF; font-weight:700; font-size:16px; text-decoration:none;">Tüm Evrakları Gör</a>
 </div>
 </section>
 
@@ -576,7 +494,7 @@ WhatsApp ile Gönder
 <a class="foot-link" href="#hizmetler" style="color: #CFDDF5; text-decoration: none;">Temizlik hizmetleri</a>
 <a class="foot-link" href="#hizmetler" style="color: #CFDDF5; text-decoration: none;">Bakım hizmetleri</a>
 <a class="foot-link" href="#hizmetler" style="color: #CFDDF5; text-decoration: none;">İzin danışmanlığı</a>
-<a class="foot-link" href="#evraklar" style="color: #CFDDF5; text-decoration: none;">Evraklar &amp; sözleşmeler</a>
+<a class="foot-link" href="evraklar.html" style="color: #CFDDF5; text-decoration: none;">Evraklar &amp; sözleşmeler</a>
 <a class="foot-link" href="#sss" style="color: #CFDDF5; text-decoration: none;">Sıkça sorulan sorular</a>
 <a class="foot-link" href="#randevu" style="color: #CFDDF5; text-decoration: none;">Randevu al</a>
 </div>
