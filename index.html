@@ -69,6 +69,9 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .doc-btn-s:hover{background:#D6E4F7}
 @media (max-width:560px){.doc-grid{grid-template-columns:1fr;gap:14px}.doc-card{flex-direction:row}.doc-thumb{width:104px;height:auto;flex:none;border-bottom:0;border-right:1px solid #E1EBFA}.doc-body{padding:14px}.doc-card h3{font-size:16px}.doc-thumb img{height:100%;object-fit:cover;object-position:top}}
 @media (max-width: 760px){.site-logo{height:64px !important}}
+#stats{grid-template-columns:repeat(5,1fr)}
+@media (max-width: 1000px){#stats{grid-template-columns:repeat(3,1fr)}}
+@media (max-width: 600px){#stats{grid-template-columns:repeat(2,1fr)}#stats>div:last-child{grid-column:1/-1}}
 </style>
 <style>[hidden]{display:none !important}
 .hero-wide{display:block}.hero-169{display:none}
@@ -275,25 +278,30 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 <!-- 7. YORUMLAR + SAYAÇ -->
 <section id="yorumlar" style="padding: 96px 20px; color: #FFFFFF; min-height: 781px; background-color: #0f1e3a">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px;">
-<div id="stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
+<div id="stats" style="display: grid; gap: 20px;">
 
 <div style="padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;">
-<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="1500" data-suffix="+" data-prefix="">1.500+</span></div>
+<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="42000" data-suffix="+" data-prefix="">42.000+</span></div>
 <div style="font-size: 13px; font-weight: 600; color: #A7BEE6; letter-spacing: 0.08em; text-transform: uppercase;">Tamamlanan temizlik</div>
 </div>
 
 <div style="padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;">
-<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="850" data-suffix="+" data-prefix="">850+</span></div>
+<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="500" data-suffix="+" data-prefix="">500+</span></div>
 <div style="font-size: 13px; font-weight: 600; color: #A7BEE6; letter-spacing: 0.08em; text-transform: uppercase;">Hasta &amp; yaşlı bakımı</div>
 </div>
 
 <div style="padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;">
-<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="400" data-suffix="+" data-prefix="">400+</span></div>
+<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="200" data-suffix="+" data-prefix="">200+</span></div>
 <div style="font-size: 13px; font-weight: 600; color: #A7BEE6; letter-spacing: 0.08em; text-transform: uppercase;">Onaylanan çalışma izni</div>
 </div>
 
 <div style="padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;">
-<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="99" data-suffix="" data-prefix="%">%99</span></div>
+<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="500" data-suffix="+" data-prefix="">500+</span></div>
+<div style="font-size: 13px; font-weight: 600; color: #A7BEE6; letter-spacing: 0.08em; text-transform: uppercase;">Onaylanan oturma izni</div>
+</div>
+
+<div style="padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;">
+<div style="font-size: clamp(2.34rem, 4.5vw, 3.24rem); font-weight: 800; color: #0FB5D6; line-height: 1; letter-spacing: -0.01em"><span class="counter" data-target="90" data-suffix="" data-prefix="%">%90</span></div>
 <div style="font-size: 13px; font-weight: 600; color: #A7BEE6; letter-spacing: 0.08em; text-transform: uppercase;">Müşteri memnuniyeti</div>
 </div>
 
