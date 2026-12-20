@@ -77,6 +77,49 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .ev-mini:hover{box-shadow:0 14px 34px rgba(15,30,58,.10);transform:translateY(-2px)}
 .ev-mini b{font-size:17px}.ev-mini span{font-size:14px;color:#6B7A93}
 @media (max-width:600px){.ev-minis{grid-template-columns:1fr;gap:10px}.ev-mini{flex-direction:row;justify-content:space-between;align-items:center;padding:16px 18px}}
+.yz-ozet{display:flex;justify-content:center;align-items:center;gap:10px;color:#CFDDF5;font-size:15px;margin-top:-28px}
+.yz-ozet b{font-size:22px;color:#FFFFFF}
+.yz-st{display:inline-flex;gap:2px}.yz-st svg{width:18px;height:18px}
+.yz-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.yz-grid:empty{display:none}
+.yz-card{margin:0;padding:24px;border-radius:20px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.16);display:flex;flex-direction:column;gap:14px}
+.yz-card blockquote{margin:0;flex-grow:1;font-size:16px;line-height:1.65;color:#FFFFFF;overflow-wrap:anywhere}
+.yz-card figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.1)}
+.yz-card figcaption b{display:block;font-size:16px;color:#FFFFFF}.yz-card figcaption span{font-size:14px;color:#A7BEE6}
+.yz-card figcaption small{font-size:13px;color:#A7BEE6;white-space:nowrap}
+.yz-bos{margin:0;text-align:center;color:#CFDDF5;font-size:16px}
+.yz-btns{display:flex;gap:12px;justify-content:center}
+.yz-btn{flex:0 0 220px;padding:14px 10px;border-radius:12px;font:inherit;font-weight:700;font-size:15px;cursor:pointer;border:0}
+.yz-btn-p{background:#0FB5D6;color:#0F1E3A}.yz-btn-p:hover{background:#FFFFFF}
+.yz-btn-s{background:rgba(255,255,255,0.1);color:#FFFFFF;border:1px solid rgba(255,255,255,0.25)}.yz-btn-s:hover{background:rgba(255,255,255,0.18)}
+.yz-form,.yz-ok{scroll-margin-top:110px}
+.yz-form{background:#FFFFFF;color:#0F1E3A;border-radius:22px;padding:28px;max-width:720px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.yz-form[hidden],.yz-ok[hidden],.yz-bos[hidden],.yz-ozet[hidden],[id^="yz-"][hidden]{display:none !important}
+.yz-form h3{margin:0;font-size:21px;font-weight:800}.yz-sub{margin:-8px 0 0;color:#4A5873;font-size:14.5px}
+.yz-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.yz-form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.yz-form input:not([type=checkbox]):not([type=radio]),.yz-form select,.yz-form textarea{font:inherit;font-weight:500;font-size:16px;padding:12px 14px;border:1.5px solid #D6E4F7;border-radius:12px;color:#0F1E3A;background:#FFFFFF;width:100%;box-sizing:border-box}
+.yz-form input:focus,.yz-form select:focus,.yz-form textarea:focus{outline:2px solid #1D5FD1;outline-offset:1px;border-color:#1D5FD1}
+.yz-form textarea{min-height:120px;resize:vertical}
+.yz-hint{font-weight:500;font-size:12.5px;color:#6B7A93}
+.yz-puan{border:0;margin:0;padding:0}.yz-puan legend{font-size:14px;font-weight:700;padding:0;margin-bottom:6px}
+.yz-stars{display:inline-flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+.yz-stars input{position:absolute;opacity:0;width:1px;height:1px}
+.yz-stars label{font-size:34px;line-height:1;color:#D6E4F7;cursor:pointer;font-weight:400;padding:2px}
+.yz-stars input:checked~label,.yz-stars label:hover,.yz-stars label:hover~label{color:#F4B740}
+.yz-stars input:focus-visible+label{outline:2px solid #1D5FD1;border-radius:6px}
+.yz-tuzak{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.yz-form label.yz-kvkk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500;font-size:13.5px;color:#4A5873}
+.yz-kvkk input{width:18px;height:18px;margin:2px 0 0;flex:none}
+.yz-link{background:none;border:0;padding:0;font:inherit;color:#1D5FD1;text-decoration:underline;cursor:pointer}
+.yz-kvkk-metin{background:#F4F8FE;border-radius:12px;padding:12px 14px;font-size:13px;color:#4A5873;line-height:1.55}.yz-kvkk-metin p{margin:0 0 6px}
+.yz-hata{margin:0;background:#FDECEC;color:#9B1C1C;border-radius:12px;padding:12px 14px;font-size:14px}
+.yz-fb{display:flex;gap:12px}.yz-fb .yz-btn{flex:1 1 0}
+.yz-btn-fp{background:#0F1E3A;color:#FFFFFF}.yz-btn-fp:hover{background:#1D5FD1}.yz-btn-fp:disabled{opacity:.6;cursor:wait}
+.yz-btn-fs{background:#EAF1FC;color:#0F1E3A}
+.yz-ok{margin:0 auto;max-width:720px;width:100%;box-sizing:border-box;background:#E8F7EF;color:#14633F;border-radius:12px;padding:14px 16px;font-size:15px;text-align:center}
+@media (max-width:900px){.yz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.yz-grid{grid-template-columns:1fr}.yz-row{grid-template-columns:1fr}.yz-form{padding:20px}.yz-btn{flex:1 1 0}.yz-ozet{margin-top:-16px}}
 </style>
 <style>[hidden]{display:none !important}
 .hero-wide{display:block}.hero-169{display:none}
@@ -313,29 +356,67 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 </div>
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; gap: 12px; margin-top: 0px; margin-right: 0px; margin-bottom: -29px; margin-left: 0px; min-height: 110px;">
 <span style="font-size: 26px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #0FB5D6">MUTLU MÜŞTERİLERİMİZ</span>
-<h2 style="margin: 0; max-width: 820px; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;">Müşterilerimiz ne diyor ?</h2>
+<h2 style="margin: 0; max-width: 820px; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;">Müşterilerimiz ne diyor?</h2>
 
 </div><div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px;">
 
 
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding-bottom: 0px; padding-top: 0px">
-<figure style="margin: 0; padding: 28px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); color: #FFFFFF; display: flex; flex-direction: column; gap: 20px;">
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg></div>
-<blockquote style="margin: 0; flex-grow: 1; font-size: 16px; line-height: 1.7; color: #FFFFFF;">"Kadıköy'deki evimiz için düzenli temizlik hizmeti alıyoruz. Gelen personel hem çok saygılı hem de işini titizlikle yapıyor."</blockquote>
-<figcaption style="display: flex; flex-direction: column; gap: 2px;"><span style="font-weight: 800; font-size: 16px; color: #FFFFFF;">Ayşe K.</span><span style="font-size: 14px; color: #A7BEE6;">Kadıköy / Ev Temizliği</span></figcaption>
-</figure>
-<figure style="margin: 0; padding: 28px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); color: #FFFFFF; display: flex; flex-direction: column; gap: 20px;">
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg></div>
-<blockquote style="margin: 0; flex-grow: 1; font-size: 16px; line-height: 1.7; color: #FFFFFF;">"Annemiz için yatılı bakıcı arayışımızda Taşçıoğlu Temizlik çok yardımcı oldu. Güvenilir ve şefkatli bir yardımcı bulduk."</blockquote>
-<figcaption style="display: flex; flex-direction: column; gap: 2px;"><span style="font-weight: 800; font-size: 16px; color: #FFFFFF;">Mehmet T.</span><span style="font-size: 14px; color: #A7BEE6;">Yaşlı Bakımı Hizmeti</span></figcaption>
-</figure>
-<figure style="margin: 0; padding: 28px; border-radius: 20px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16); color: #FFFFFF; display: flex; flex-direction: column; gap: 20px;">
-<div role="img" aria-label="5 üzerinden 5 yıldız" style="display: flex; gap: 3px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="#0FB5D6" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"></path></svg></div>
-<blockquote style="margin: 0; flex-grow: 1; font-size: 16px; line-height: 1.7; color: #FFFFFF;">"Bakıcımızın oturma ve çalışma izni başvurularını eksiksiz yönettiler. Yasal süreçlerdeki destekleri harikaydı."</blockquote>
-<figcaption style="display: flex; flex-direction: column; gap: 2px;"><span style="font-weight: 800; font-size: 16px; color: #FFFFFF;">Selin A.</span><span style="font-size: 14px; color: #A7BEE6;">Çalışma İzni Danışmanlığı</span></figcaption>
-</figure>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="yz-star" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></defs></svg>
+<div id="yz-ozet" class="yz-ozet" hidden></div>
+<div id="yz-liste" class="yz-grid" aria-live="polite"></div>
+<p id="yz-bos" class="yz-bos" hidden>Henüz yayınlanmış yorum yok. Hizmetimizi aldıysanız ilk yorumu siz yazın.</p>
+<div class="yz-btns">
+<button type="button" id="yz-yaz-btn" class="yz-btn yz-btn-p" aria-expanded="false" aria-controls="yz-form">Yorum Yaz</button>
+<button type="button" id="yz-tum-btn" class="yz-btn yz-btn-s" hidden>Tüm Yorumlar</button>
 </div>
+
+<form id="yz-form" class="yz-form" hidden novalidate>
+<h3>Yorum yazın</h3>
+<p class="yz-sub">Yorumunuz kontrol edildikten sonra sitede yayınlanır.</p>
+<div class="yz-row">
+<label>Adınız Soyadınız
+<input name="ad_soyad" id="yz-ad" maxlength="60" autocomplete="name" required>
+<span class="yz-hint" id="yz-onizleme">Sitede yalnızca adınız ve soyadınızın baş harfi görünür.</span>
+</label>
+<label>Aldığınız hizmet
+<select name="hizmet" required>
+<option value="">Seçiniz</option>
+<option value="temizlik">Temizlik</option>
+<option value="bakim">Hasta – Yaşlı Bakımı</option>
+<option value="danismanlik">Danışmanlık</option>
+</select>
+</label>
+</div>
+<fieldset class="yz-puan">
+<legend>Puanınız</legend>
+<div class="yz-stars">
+<input type="radio" name="puan" id="yz-p5" value="5"><label for="yz-p5" title="5 yıldız">★</label>
+<input type="radio" name="puan" id="yz-p4" value="4"><label for="yz-p4" title="4 yıldız">★</label>
+<input type="radio" name="puan" id="yz-p3" value="3"><label for="yz-p3" title="3 yıldız">★</label>
+<input type="radio" name="puan" id="yz-p2" value="2"><label for="yz-p2" title="2 yıldız">★</label>
+<input type="radio" name="puan" id="yz-p1" value="1"><label for="yz-p1" title="1 yıldız">★</label>
+</div>
+</fieldset>
+<label>Yorumunuz
+<textarea name="yorum" id="yz-metin" minlength="10" maxlength="1000" required></textarea>
+<span class="yz-hint"><span id="yz-say">0</span> / 1000</span>
+</label>
+<div class="yz-tuzak" aria-hidden="true"><label>Web siteniz<input name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+<label class="yz-kvkk"><input type="checkbox" name="kvkk_onay" required><span>Adımın baş harfli hâlinin ve yorumumun sitede yayınlanmasına izin veriyorum. <button type="button" class="yz-link" id="yz-kvkk-ac" aria-expanded="false" aria-controls="yz-kvkk-metin">Aydınlatma metni</button></span></label>
+<div id="yz-kvkk-metin" class="yz-kvkk-metin" hidden>
+<p><b>Kişisel Verilerin Korunması Hakkında Aydınlatma</b></p>
+<p>Taşçıoğlu Temizlik &amp; Danışmanlık olarak, yorum formunda verdiğiniz ad soyad, aldığınız hizmet, puan ve yorum bilgilerinizi yalnızca yorumunuzu değerlendirmek ve onayınızla sitemizde yayınlamak amacıyla işliyoruz. Sitede adınızın yalnızca ilk adı ve soyadının baş harfi görünür. Kötüye kullanımı önlemek için bağlantı adresinizin (IP) yalnızca geri döndürülemez özeti tutulur.</p>
+<p>Verileriniz üçüncü kişilerle paylaşılmaz. 6698 sayılı KVKK'nın 11. maddesindeki haklarınız kapsamında yorumunuzun silinmesini dilediğiniz zaman isteyebilirsiniz: 0216 412 46 22 · 0532 284 67 83.</p>
+</div>
+<div id="yz-turnstile"></div>
+<p id="yz-hata" class="yz-hata" role="alert" hidden></p>
+<div class="yz-fb">
+<button type="submit" class="yz-btn yz-btn-fp" id="yz-gonder">Gönder</button>
+<button type="button" class="yz-btn yz-btn-fs" id="yz-vazgec">Vazgeç</button>
+</div>
+</form>
+<p id="yz-tesekkur" class="yz-ok" role="status" hidden>Teşekkürler! Yorumunuz alındı, kontrol edildikten sonra yayınlanacak.</p>
 
 </div>
 </section>
@@ -574,6 +655,68 @@ WhatsApp ile Gönder
   window.addEventListener('resize',sync);
   function start(){ready=true;sync();}
   if(document.readyState==='complete'){setTimeout(start,150);}else{window.addEventListener('load',function(){setTimeout(start,150);});}
+})();
+</script>
+<script>
+(function(){
+  var API='https://panel-production-72b4.up.railway.app';
+  var TURNSTILE_SITE_KEY=''; // Cloudflare site anahtarı gelince buraya yazılacak
+  var ILK=6;
+  var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+  var HIZ={temizlik:'Temizlik',bakim:'Hasta – Yaşlı Bakımı',danismanlik:'Danışmanlık'};
+  var $=function(id){return document.getElementById(id)};
+  var liste=$('yz-liste'),ozet=$('yz-ozet'),bos=$('yz-bos'),tum=$('yz-tum-btn'),form=$('yz-form'),yaz=$('yz-yaz-btn');
+  var hepsi=[];
+  function esc(t){var d=document.createElement('div');d.textContent=t==null?'':String(t);return d.innerHTML}
+  function yildiz(n){var h='';for(var i=1;i<=5;i++)h+='<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#yz-star" fill="'+(i<=n?'#0FB5D6':'rgba(255,255,255,.22)')+'"/></svg>';return '<span class="yz-st" role="img" aria-label="5 üzerinden '+n+' yıldız">'+h+'</span>'}
+  function tarih(t){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(t||'');return m?(+m[3])+' '+AY[+m[2]-1]+' '+m[1]:''}
+  function gorunenAd(a){var k=(a||'').trim().split(/\s+/).filter(Boolean);if(!k.length)return '';if(k.length==1)return k[0];return k[0]+' '+k[k.length-1].charAt(0).toLocaleUpperCase('tr-TR')+'.'}
+  function ciz(n){liste.innerHTML=hepsi.slice(0,n).map(function(y){
+    return '<figure class="yz-card">'+yildiz(+y.puan||0)+'<blockquote>'+esc(y.yorum)+'</blockquote><figcaption><div><b>'+esc(y.gorunen_ad)+'</b><span>'+esc(y.hizmet_adi||HIZ[y.hizmet]||'')+'</span></div><small>'+esc(tarih(y.tarih))+'</small></figcaption></figure>'}).join('');
+    tum.hidden=!(hepsi.length>n);}
+  function yukle(){
+    fetch(API+'/api/web-yorumlar',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+      hepsi=(d&&d.yorumlar)||[];
+      if(hepsi.length){var o=Number(d.ortalama)||0;
+        ozet.innerHTML=yildiz(Math.round(o))+'<b>'+o.toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1})+'</b><span>· '+(d.adet||hepsi.length)+' yorum</span>';
+        ozet.hidden=false;bos.hidden=true;ciz(ILK);}
+      else{ozet.hidden=true;bos.hidden=false;liste.innerHTML='';tum.hidden=true;}
+    }).catch(function(){bos.hidden=false;});
+  }
+  tum.addEventListener('click',function(){ciz(hepsi.length);tum.hidden=true;});
+  var tsYuklendi=false,tsId=null;
+  function turnstile(){
+    if(!TURNSTILE_SITE_KEY||tsYuklendi)return;tsYuklendi=true;
+    window.yzTsHazir=function(){tsId=window.turnstile.render('#yz-turnstile',{sitekey:TURNSTILE_SITE_KEY,language:'tr'});};
+    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=yzTsHazir';sc.async=true;document.head.appendChild(sc);
+  }
+  function ac(acik){form.hidden=!acik;yaz.setAttribute('aria-expanded',String(acik));if(acik){$('yz-tesekkur').hidden=true;turnstile();form.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){$('yz-ad').focus({preventScroll:true})},400);}}
+  yaz.addEventListener('click',function(){ac(form.hidden);});
+  $('yz-vazgec').addEventListener('click',function(){ac(false);yaz.focus();});
+  $('yz-kvkk-ac').addEventListener('click',function(){var m=$('yz-kvkk-metin');m.hidden=!m.hidden;this.setAttribute('aria-expanded',String(!m.hidden));});
+  $('yz-ad').addEventListener('input',function(){var g=gorunenAd(this.value);$('yz-onizleme').textContent=g?'Sitede "'+g+'" olarak görünür.':'Sitede yalnızca adınız ve soyadınızın baş harfi görünür.';});
+  $('yz-metin').addEventListener('input',function(){$('yz-say').textContent=this.value.length;});
+  function hata(t){var h=$('yz-hata');h.textContent=t;h.hidden=!t;}
+  form.addEventListener('input',function(){if(!$('yz-hata').hidden)hata('');});form.addEventListener('change',function(){if(!$('yz-hata').hidden)hata('');});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();hata('');
+    var f=form.elements,ad=f.ad_soyad.value.trim(),hz=f.hizmet.value,p=(form.querySelector('input[name=puan]:checked')||{}).value,yo=f.yorum.value.trim();
+    if(ad.length<2)return hata('Lütfen adınızı ve soyadınızı yazın.');
+    if(!hz)return hata('Lütfen aldığınız hizmeti seçin.');
+    if(!p)return hata('Lütfen yıldızlardan puanınızı seçin.');
+    if(yo.length<10)return hata('Yorumunuz en az 10 karakter olmalı.');
+    if(!f.kvkk_onay.checked)return hata('Yorumun yayınlanması için onay kutusunu işaretleyin.');
+    var tok='';if(TURNSTILE_SITE_KEY){tok=(window.turnstile&&tsId!==null)?window.turnstile.getResponse(tsId):'';if(!tok)return hata('Lütfen robot kontrolünü tamamlayın.');}
+    var b=$('yz-gonder');b.disabled=true;b.textContent='Gönderiliyor…';
+    fetch(API+'/api/web-yorum',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ad_soyad:ad,hizmet:hz,puan:+p,yorum:yo,kvkk_onay:true,turnstile_token:tok,web_sitesi:f.web_sitesi.value})})
+    .then(function(r){return r.json().catch(function(){return {ok:false}})})
+    .then(function(d){
+      if(d&&d.ok){form.reset();$('yz-say').textContent='0';$('yz-onizleme').textContent='Sitede yalnızca adınız ve soyadınızın baş harfi görünür.';form.hidden=true;yaz.setAttribute('aria-expanded','false');var t=$('yz-tesekkur');t.hidden=false;t.scrollIntoView({behavior:'smooth',block:'center'});}
+      else hata((d&&d.hata)||'Yorum gönderilemedi. Lütfen biraz sonra tekrar deneyin.');
+    }).catch(function(){hata('Bağlantı kurulamadı. Lütfen biraz sonra tekrar deneyin.');})
+    .then(function(){b.disabled=false;b.textContent='Gönder';if(TURNSTILE_SITE_KEY&&window.turnstile&&tsId!==null)window.turnstile.reset(tsId);});
+  });
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();yukle();}},{rootMargin:'600px'});io.observe($('yorumlar'));}else yukle();
 })();
 </script>
 </body>
