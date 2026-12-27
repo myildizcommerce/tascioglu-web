@@ -120,6 +120,7 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .yz-ok{margin:0 auto;max-width:720px;width:100%;box-sizing:border-box;background:#E8F7EF;color:#14633F;border-radius:12px;padding:14px 16px;font-size:15px;text-align:center}
 @media (max-width:900px){.yz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.yz-grid{grid-template-columns:1fr}.yz-row{grid-template-columns:1fr}.yz-form{padding:20px}.yz-btn{flex:1 1 0}.yz-ozet{margin-top:-16px}}
+@media (max-width: 640px){footer{padding-bottom:96px !important}}
 </style>
 <style>[hidden]{display:none !important}
 .hero-wide{display:block}.hero-169{display:none}
@@ -600,7 +601,7 @@ WhatsApp ile Gönder
 </div>
 <div style="border-top: 1px solid rgba(255,255,255,0.12); padding-top: 22px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #A7BEE6;">
 <span>© 2026 Taşçıoğlu Temizlik. Tüm hakları saklıdır.</span>
-<span>Kadıköy · İstanbul</span>
+<span style="display:flex; flex-wrap:wrap; gap:6px 18px;"><a class="foot-link" href="cerez.html" style="color:#A7BEE6; text-decoration:none;">Çerez Politikası</a><a class="foot-link" href="#" data-cerez style="color:#A7BEE6; text-decoration:none;">Çerez Tercihi</a><span>Kadıköy · İstanbul</span></span>
 </div>
 </div>
 </footer>
@@ -647,6 +648,7 @@ WhatsApp ile Gönder
     if(!n||!p||!s){err.textContent='Lütfen ad soyad, telefon ve hizmet türünü doldurun.';err.hidden=false;sent.hidden=true;return;}
     err.hidden=true;
     var text='Merhaba, Taşçıoğlu Temizlik web sitesinden randevu talebi:\nAd Soyad: '+n+'\nTelefon: '+p+'\nTalep edilen hizmet: '+s;
+    if(window.olcum)olcum('randevu_formu',{hizmet:document.getElementById('r-hizmet').value});
     window.open('https://wa.me/905322846783?text='+encodeURIComponent(text),'_blank');sent.hidden=false;});
 })();
 </script>
@@ -726,6 +728,7 @@ WhatsApp ile Gönder
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();yukle();}},{rootMargin:'600px'});io.observe($('yorumlar'));}else yukle();
 })();
 </script>
+<script src="assets/olcum.js?v=1"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b70b6c6dce643589f27e5cf3e649fcd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
